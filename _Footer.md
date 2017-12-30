@@ -1,1 +1,1 @@
-Shenzhen Doctors of Intelligence \& Technology Co. Ltd: [wwww.doit.am](http://doit.am/), SZDOIT official online Shops: [www.vvdoit.com](http://vvdoit.com/), and [www.smartarduino.com](http://www.smartarduino.com/)
+Smaring Co. Ltd: [wwww.smaring.com](http://smaring.com/), online Shops: [www.smaring.com](http://smaring.com/)
