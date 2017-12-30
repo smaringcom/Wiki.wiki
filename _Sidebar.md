@@ -1,4 +1,4 @@
-# [Home](https://github.com/smaringcom/wiki)
+# [Home](https://github.com/smaringcom/wiki/wiki)
 
 # Ingeneral
 * [[About Smaring]]
