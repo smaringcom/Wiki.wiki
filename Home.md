@@ -1,4 +1,4 @@
-### Welcome to the smaring(http://www.smaring.com/) wiki, which is professional robotics and electronics!
+### Welcome to the [smaring](http://www.smaring.com/) wiki, which is professional robotics and electronics!
 
 * Our official shop: [www.smaring.com](http://www.smaring.com/).
 
