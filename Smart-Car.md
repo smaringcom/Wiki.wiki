@@ -1,1 +1,5 @@
-* [Installation for 4WD tank chassis]()
+* [Installation for 4WD tank chassis](https://github.com/smaringcom/Resources/blob/master/4轮tank.rar)
+
+* [Installation for Metal wheel tank chassis](https://github.com/smaringcom/Resources/blob/master/Installation%20for%20robot%20tank%20car%20chassis.pdf)
+
+* [Installation for Walee tank chassis](https://github.com/smaringcom/Resources/blob/master/walee.zip)
