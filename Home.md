@@ -4,7 +4,7 @@
 
 Our manufacture factory: [www.smaringmould.com](https://www.smaringmould.com/).
 
-Skype: makerobotix
+Skype: smaring smaring
 
 WhatsApp: +86-15112256789
 
