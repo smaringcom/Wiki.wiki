@@ -2,4 +2,4 @@
 
 * [User manual](https://github.com/smaringcom/Resources/blob/master/32ServoController.zip)
 
-* [how to buy](http://www.smaring.com/ismaring-32-channel-servo-controller-control-board-robot-ps2-controller-receiver-handle-for-arduino-robot-diy-platform-p841407.html)
+* [how to buy](http://www.smaring.com/32ch32-channel-servo-controller-control-board-robot-ps2-controller-receiver-transmitter-handle-for-arduino-robot-diy-rc-toy-p1282902.html)
