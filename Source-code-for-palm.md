@@ -8,3 +8,4 @@
 * [Finger video]()
 
 * [Source code](https://github.com/smaringcom/Resources/blob/master/LeHand.rar)
+* [Manual](https://github.com/smaringcom/Resources/blob/master/LeHand.rar)
