@@ -7,6 +7,8 @@ Our manufacture factory: [www.smaringmould.com](https://www.smaringmould.com/).
 
 Skype: smaring
 
+Facebook Messager: Smaring smaring
+
 WhatsApp: +86-18617171949
 
 Emails:ismaring@smaring.com; info@smaring.com
