@@ -1,5 +1,18 @@
 ### Welcome to the [smaring](http://www.smaring.com/) wiki, which is professional robotics and electronics!
 
+We are specialized on Electronics and Robotics, which are listed as follows.
+
+* sensors;
+* development boards, like Arduino, Raspberry pi;
+* Modules;
+* and other electronic accessories.
+* smart car chassis
+* car accessory;
+* Humanoid;
+* robot arm;
+* and so on.
+
+
 * AliExpress Shop: [AliExpress Shop](https://www.aliexpress.com/store/3619085?spm=5261.seller_index.0.0.50003e5fQ3w0x0)
 * Our official shop: [www.smaring.com](http://www.smaring.com/).
 
