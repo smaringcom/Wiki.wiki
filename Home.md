@@ -2,14 +2,14 @@
 
 We are specialized on Electronics and Robotics, which are listed as follows.
 
-* sensors;
-* development boards, like Arduino, Raspberry pi;
-* Modules;
-* and other electronic accessories.
-* smart car chassis
-* car accessory;
-* Humanoid;
-* robot arm;
+* [sensors](https://github.com/smaringcom/wiki/wiki/Sensors);
+* [development boards, like Arduino, Raspberry pi](https://github.com/smaringcom/wiki/wiki/Development-boards);
+* [Modules](https://github.com/smaringcom/wiki/wiki/Modules);
+* and [other electronic accessories](https://github.com/smaringcom/wiki/wiki/Other-electronic-accessory).
+* [smart car chassis](https://github.com/smaringcom/wiki/wiki/Smart-Car);
+* [Robot accessory](https://github.com/smaringcom/wiki/wiki/Robot-Accessory);
+* [Humanoid](https://github.com/smaringcom/wiki/wiki/Humanoid);
+* [robot arm](https://github.com/smaringcom/wiki/wiki/Robot-Arm);
 * and so on.
 
 
