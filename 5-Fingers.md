@@ -2,8 +2,8 @@
 
 * [How to buy](http://ae01.alicdn.com/kf/HTB1RO5manlYBeNjSszcq6zwhFXaL.jpg)
 
-* [Watch video](http://v.youku.com/v_show/id_XMTcxNjU5ODQwMA==.html?beta&)
+* [Watch video](https://www.facebook.com/smaring.smaring.52)
 
-* [Finger video](http://v.youku.com/v_show/id_XMTg2ODg1MjcwMA==.html)
+* [Finger video1](https://www.youtube.com/watch?v=C51xeIPQNxM), [Video2](https://www.youtube.com/watch?v=vnrnPZ6rdl8)
 
-* [User Manual]()
+* [User Manual](https://github.com/smaringcom/Resources/blob/master/5finger.pdf)
