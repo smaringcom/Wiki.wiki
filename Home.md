@@ -12,9 +12,18 @@ We are specialized on Electronics and Robotics, which are listed as follows.
 * [robot arm](https://github.com/smaringcom/wiki/wiki/Robot-Arm);
 * and so on.
 
-## Our online Shops
+## Our Online Shop
 
 * Our official shop: [www.electroch.com](https://www.electroch.com/).
+
+## Our Service
+
+* Customized PCB;
+* Customized Robotics;
+* Program developments;
+* Customized products on electronics;
+* Wholesale in the world;
+* ......
 
 ## Contact Information
 Our manufacture factory: [www.smaringmould.com](https://www.smaringmould.com/).
