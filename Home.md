@@ -14,7 +14,6 @@ We are specialized on Electronics and Robotics, which are listed as follows.
 
 ## Our online Shops
 
-* AliExpress Shop: [AliExpress Shop](https://www.aliexpress.com/store/3619085?spm=5261.seller_index.0.0.50003e5fQ3w0x0)
 * Our official shop: [www.electroch.com](https://www.electroch.com/).
 
 ## Contact Information
