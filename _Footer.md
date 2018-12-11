@@ -1,1 +1,1 @@
-Smaring Co. Ltd: [wwww.smaring.com](http://smaring.com/), online Shops: [www.smaring.com](http://smaring.com/)
+ElectroCh Co. Ltd: [wwww.electroch.com](https://electroch.com/), online Shops: [www.electroch.com](https://electroch.com/)
