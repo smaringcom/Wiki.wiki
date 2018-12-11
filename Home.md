@@ -1,4 +1,4 @@
-### Welcome to the [smaring](http://www.smaring.com/) wiki, which is professional robotics and electronics!
+### Welcome to the [ElectroCh](https://www.electroch.com/) wiki, which is professional online electronic channel for robotics and electronics! Here, you can get your wanted electronics modules and robotics or robot parts.
 
 We are specialized on Electronics and Robotics, which are listed as follows.
 
@@ -15,7 +15,7 @@ We are specialized on Electronics and Robotics, which are listed as follows.
 ## Our online Shops
 
 * AliExpress Shop: [AliExpress Shop](https://www.aliexpress.com/store/3619085?spm=5261.seller_index.0.0.50003e5fQ3w0x0)
-* Our official shop: [www.smaring.com](http://www.smaring.com/).
+* Our official shop: [www.electroch.com](https://www.electroch.com/).
 
 ## Contact Information
 Our manufacture factory: [www.smaringmould.com](https://www.smaringmould.com/).
@@ -26,6 +26,6 @@ Facebook Messager: Smaring smaring
 
 WhatsApp: +86-18617171949
 
-Emails:ismaring@smaring.com; info@smaring.com
+Emails:eric@electroch.com; guler88@163.com
 
 If you want buy some other items from China, or wholesale, please feel free to contact me, and I will help you. Thanks!
