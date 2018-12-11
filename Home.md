@@ -26,14 +26,11 @@ We are specialized on Electronics and Robotics, which are listed as follows.
 * ......
 
 ## Contact Information
-Our manufacture factory: [www.smaringmould.com](https://www.smaringmould.com/).
 
-Skype: smaring
-
-Facebook Messager: Smaring smaring
-
-WhatsApp: +86-18617171949
-
-Emails:eric@electroch.com; guler88@163.com
+* Skype: smaring
+* Facebook Messager: Smaring smaring
+* wechat: 18617171949
+* WhatsApp: +86-18617171949
+* Emails:eric@electroch.com; guler88@163.com
 
 If you want buy some other items from China, or wholesale, please feel free to contact me, and I will help you. Thanks!
