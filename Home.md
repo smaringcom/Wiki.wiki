@@ -1,3 +1,7 @@
+### Warm Reminder--how to search in github wiki
+please firstly install the extension by [this way](https://github.com/linyows/github-wiki-search)
+
+
 ### Welcome to the [ElectroCh](https://www.electroch.com/) wiki, which is professional online electronic channel for robotics and electronics! Here, you can get your wanted electronics modules and robotics or robot parts.
 
 We are specialized on Electronics and Robotics, which are listed as follows.
