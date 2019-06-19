@@ -7,7 +7,8 @@
 
 # Electronics
 * [[Sensors]]
-* [[Modules]]
+* [[Communication]]
+* [[Servo & Motor]]
 * [[Development boards]]
 * [[Other electronic accessory]]
 
