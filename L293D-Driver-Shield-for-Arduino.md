@@ -25,7 +25,8 @@ Arduino is a good introduction to electronic production, by using the motor expa
 
 ### source code download
 [source code](https://github.com/smaringcom/Resources/blob/master/SourceCodeforBluetooth.rar)
-which is controlled by bluetooth (control distance is about 10m or so), but also can be controlled by wifi (wifi has 100m control distance) with the [app](https://github.com/smaringcom/Resources/blob/master/WifiBTcar.zip)
+
+which is controlled by bluetooth (control distance is about 10m or so), but also can be controlled by wifi (wifi has 100m control distance) with the [[Android App for car]].
 
 ### Q and A
 * How many motors can I connect?
