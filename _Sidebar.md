@@ -3,6 +3,7 @@
 # Ingeneral
 * [[About Smaring]]
 * [[General Tools]]
+* [[SoftWare]]
 * [[General Drivers]]
 
 # Electronics
