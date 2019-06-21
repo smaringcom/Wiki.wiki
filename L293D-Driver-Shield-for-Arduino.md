@@ -24,7 +24,7 @@ Arduino is a good introduction to electronic production, by using the motor expa
 ### How to Get?
 
 ### Download Center
-* [source code download](https://github.com/smaringcom/Resources/blob/master/SourceCodeforBluetooth.rar)
+* [source code(basic version)](https://github.com/smaringcom/Resources/blob/master/SourceCodeforBluetooth.rar)
 which is controlled by bluetooth (control distance is about 10m or so), but also can be controlled by wifi (wifi has 100m control distance).
 * [Android App for car](https://github.com/smaringcom/wiki/wiki/SoftWare#android-app-for-car).
 * [DataSheet for L293D shield](https://github.com/smaringcom/Resources/blob/master/DataSheetforL293D.pdf)
