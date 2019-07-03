@@ -2,7 +2,7 @@
 please firstly install the extension by [this way](https://github.com/linyows/github-wiki-search)
 
 
-### Welcome to the [ElectroCh](https://www.electroch.com/) wiki, which is professional online electronic channel for robotics and electronics! Here, you can get your wanted electronics modules and robotics or robot parts.
+### Welcome to the [Dig Electronics](https://www.digelectronics.com/) wiki, which is professional online electronic channel for robotics and electronics! Here, you can get your wanted electronics modules and robotics or robot parts.
 
 We are specialized on Electronics and Robotics, which are listed as follows.
 
@@ -18,7 +18,7 @@ We are specialized on Electronics and Robotics, which are listed as follows.
 
 ## Our Online Shop
 
-* Our official shop: [www.electroch.com](https://www.electroch.com/).
+* Our official shop: [www.electroch.com](https://www.digelectronics.com/).
 
 ## Our Service
 
@@ -35,6 +35,6 @@ We are specialized on Electronics and Robotics, which are listed as follows.
 * Facebook Messager: Smaring smaring
 * wechat: 18617171949
 * WhatsApp: +86-18617171949
-* Emails:eric@electroch.com; guler88@163.com
+* Emails:eric@digelectronics.com; guler88@163.com
 
 If you want buy some other items from China, or wholesale, please feel free to contact me, and I will help you. Thanks!
