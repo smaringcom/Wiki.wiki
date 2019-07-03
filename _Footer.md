@@ -1,1 +1,1 @@
-Dig Electronics Co. Ltd: [wwww.digelectronics.com](https://digelectronics.com/), online Shops: [www.digelectronics.com](https://digelectronics.com/)
+Dig Electronics Co. Ltd, online Shops: [www.digelectronics.com](https://digelectronics.com/), [AliExpress Shop](https://heico.aliexpress.com/store/4396057?spm=a2g0o.detail.1000061.1.543a4b1e2HhxPz). Email: eric@digelectronics.com, skype: ismaring@smaring.com.
