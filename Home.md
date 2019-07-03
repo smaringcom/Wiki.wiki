@@ -1,5 +1,7 @@
 ### Warm Reminder--how to search in github wiki
-please firstly install the extension by [this way](https://github.com/linyows/github-wiki-search)
+Hello, everyone, if you are digging your electronics, please come here, www.digelectronics.com. It is right. We will provide many types of electronics for you.
+
+Please firstly install the extension by [this way](https://github.com/linyows/github-wiki-search) to search the wiki pages.
 
 
 ### Welcome to the [Dig Electronics](https://www.digelectronics.com/) wiki, which is professional online electronic channel for robotics and electronics! Here, you can get your wanted electronics modules and robotics or robot parts.
@@ -18,7 +20,7 @@ We are specialized on Electronics and Robotics, which are listed as follows.
 
 ## Our Online Shop
 
-* Our official shop: [www.electroch.com](https://www.digelectronics.com/).
+* Our official shop: [www.digelectronics.com](https://www.digelectronics.com/).
 
 ## Our Service
 
