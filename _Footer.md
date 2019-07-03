@@ -1,1 +1,1 @@
-ElectroCh Co. Ltd: [wwww.electroch.com](https://electroch.com/), online Shops: [www.electroch.com](https://electroch.com/)
+Dig Electronics Co. Ltd: [wwww.digelectronics.com](https://digelectronics.com/), online Shops: [www.digelectronics.com](https://digelectronics.com/)
