@@ -18,7 +18,7 @@ Need to measure water quality and other parameters, but haven't got any low cost
 * Gain Adjustment Potentiometer
 * Power Indicator LED
 * Cable Length from sensor to BNC connector:660mm
-## Sample Code
+## Manual and Code
 * [download](https://github.com/smaringcom/Resources/blob/master/phSensor.ino)
 * [user manual](https://github.com/smaringcom/Resources/blob/master/phSensor.pdf)
 ## How to buy
