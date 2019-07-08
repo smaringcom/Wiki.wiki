@@ -1,3 +1,3 @@
 ## Installation for Robotics
-* Yuntai platform
+* [[Yutai Platform]]
 
