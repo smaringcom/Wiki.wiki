@@ -6,5 +6,5 @@
 * [[Installation for Metal tank wheel]];
 * [[Installation for 6wd wheeled car]];
 
-## User Manual
-* [L293D Driver Shield for Arduino](https://github.com/smaringcom/wiki/wiki/L293D-Driver-Shield-for-Arduino)
+
+
